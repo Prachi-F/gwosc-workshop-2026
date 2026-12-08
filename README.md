@@ -1,0 +1,1 @@
+# gwosc-workshop-2026
